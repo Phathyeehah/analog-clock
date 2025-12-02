@@ -1,0 +1,182 @@
+body{
+    background-color: rgb(230, 170, 160);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.clock{
+    width:500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 5px solid;
+    border-color: rgb(65, 58, 58);
+    background-color:rgb(235, 212, 212);
+    position:relative;
+    margin:0px;
+    color:rgb(85, 70, 70);
+    font-weight: bold;
+    font-size: 30px;
+}
+.dot{
+    position: absolute;
+    background-color: rgb(85, 70, 70);
+    width:15px;
+    height: 15px;
+    border-radius: 50%;
+    top:242.5px;
+    left:242.5px;
+
+}
+.number-1{
+    position:absolute;
+    top:40px;
+    left:360px;
+
+}
+.number-2{
+    position:absolute;
+    top:135px;
+    left:440px;
+
+}
+.number-3{
+    position:absolute;
+    top:235px;
+    left:470px;
+}
+.number-4{
+    position:absolute;
+    top:340px;
+    left:440px;
+}
+.number-5{
+    position:absolute;
+    top:430px;
+    left:350px;
+}
+.number-6{
+    position:absolute;
+    top:460px;
+    left:240px;
+}
+.number-7{
+    position:absolute;
+    top:430px;
+    left:120px;
+
+}
+.number-8{
+    position:absolute;
+    top:340px;
+    left:40px;
+
+}
+.number-9{
+    position:absolute;
+    top:235px;
+    left:10px;
+
+}
+.number-10{
+    position:absolute;
+    top:135px;
+    left:35px;
+
+}
+.number-11{
+    position:absolute;
+    top:40px;
+    left:120px;
+
+}
+.number-12{
+    position:absolute;
+    top:10px;
+    left:235px;
+
+}
+.brand{
+    font-size: 25px;
+    font-weight: bold;
+    position: relative;
+    top:80px;
+    left:200px;
+
+}
+.hour-handwrapper{
+    width:300px;
+    height:300px;
+    position:absolute;
+    border-radius: 50%;
+    top:100px;
+    left:100px;
+    
+}
+.hour-hand{
+    position: relative;
+}
+.hour-hand .hand{
+    width:10px;
+    height:100px;
+    background-color: rgb(85, 70, 70);
+    position: relative;
+    left:145px;
+    top: 50px;
+}
+.hour-hand .arrow{
+    position: absolute;
+    transform: rotate(180deg);
+    left:134.5px;
+    top:35px;
+    font-size: 45px;
+    color: rgb(85, 70, 70) ;
+}
+.minute-handwrapper{
+    width:400px;
+    height:400px;
+    position:absolute;
+    border-radius: 50%;
+    top:50px;
+    left:50px;
+    
+}
+.minute-hand{
+    position: relative;
+}
+.minute-hand .hand{
+    width:4px;
+    height:180px;
+    background-color: rgb(85, 70, 70);
+    position: relative;
+    left:198px;
+    top: 20px;
+}
+.minute-hand .arrow{
+    position: absolute;
+    transform: rotate(180deg);
+    left:190px;
+    top:10px;
+    color: rgb(85, 70, 70) ;
+}
+.second-handwrapper{
+    width:450px;
+    height:450px;
+    position:absolute;
+    border-radius: 50%;
+    top:25px;
+    left:25px;
+    
+}
+.second-hand{
+    position: relative;
+}
+.second-hand .hand{
+    width:2px;
+    height:200px;
+    background-color: rgb(179, 30, 30);
+    position: relative;
+    left:224.3px;
+    top: 25px; 
+
+}
+
+
